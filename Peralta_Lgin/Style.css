@@ -1,0 +1,151 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0f0f0f;
+  background-image: radial-gradient(#2a2a2a 1px, transparent 1px);
+  background-size: 24px 24px;
+  font-family: sans-serif;
+}
+
+.card {
+  background: #1a1a1a;
+  border: 1px solid #2e2e2e;
+  border-radius: 14px;
+  padding: 2rem;
+  width: 360px;
+  color: #f1f1f1;
+}
+
+h2 { font-size: 22px; margin-bottom: 4px; }
+
+label {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 5px;
+  margin-top: 14px;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 9px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #111;
+  color: #f1f1f1;
+  outline: none;
+}
+
+input:focus  { border-color: #6c63ff; }
+input.error  { border-color: #ef4444; }
+input.valid  { border-color: #22c55e; }
+
+.pass-wrap {
+  display: flex;
+  gap: 8px;
+}
+
+.pass-wrap input {
+  flex: 1;
+}
+
+.pass-wrap button {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #888;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0 10px;
+}
+
+.err {
+  color: #ef4444;
+  font-size: 12px;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+.success {
+  display: none;
+  background: #ecfdf5;
+  border: 1px solid #6ee7b7;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+  color: #065f46;
+  margin-bottom: 12px;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #6c63ff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover { background: #574fd6; }
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #2e2e2e;
+}
+
+.divider span { font-size: 12px; color: #888; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.social-item p { font-size: 11px; color: #888; }
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #2e2e2e;
+  background: #111;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.social-btn:hover { background: #222; }
+
+.signup {
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  margin-top: 20px;
+}
+
+.signup a { color: #6c63ff; text-decoration: none; }
